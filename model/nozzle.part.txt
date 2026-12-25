@@ -1,0 +1,16 @@
+partdown 3
+part "Duză de aplicare (11)" {
+  material "304 stainless"
+  color "#dfe3e6"
+  bought
+
+  param tip_d = 4 mm in 2..5 mm "Diametrul vârfului"
+  sketch half on xz { profile = polygon([[0, 0], [tip_d / 2, 0], [5 mm, 26 mm], [7 mm, 28 mm], [7 mm, 44 mm], [10 mm, 48 mm], [10 mm, 176 mm], [7 mm, 180 mm], [7 mm, 192 mm], [4 mm, 194 mm], [4 mm, 300 mm], [0, 300 mm]]) }
+  tube = revolve(half, axis: y)
+  sketch plate_plan on xy(84 mm) { outline = rect(66 mm, 86 mm, center: [0, 26 mm], corner: 5 mm) }
+  plate = extrude(plate_plan, 10 mm)
+  sketch rod_plan on xy(93 mm) { outline = circle(d: 12 mm, center: [-15 mm, 45 mm]) + circle(d: 12 mm, center: [15 mm, 45 mm]) }
+  rods = extrude(rod_plan, 130 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame down = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+}

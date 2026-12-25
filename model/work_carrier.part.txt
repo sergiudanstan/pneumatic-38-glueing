@@ -1,0 +1,14 @@
+partdown 3
+part "Suport de piese (3)" {
+  material "6061-T6"
+  color "#9fb0bd"
+  made by machine
+
+  param side = 200 mm in 190..210 mm "Latură"
+  sketch plan on xy(800 mm) { outline = rect(side, side, corner: 8 mm) - circle(d: 84 mm) }
+  plate = extrude(plan, 16 mm)
+  // Two locating blocks at opposite corners
+  sketch blocks_plan on xy(815 mm) { outline = turn(rect(24 mm, 44 mm, center: [80 mm, 0], corner: 2 mm), 45 deg) + turn(rect(24 mm, 44 mm, center: [80 mm, 0], corner: 2 mm), 225 deg) }
+  blocks = extrude(blocks_plan, 17 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

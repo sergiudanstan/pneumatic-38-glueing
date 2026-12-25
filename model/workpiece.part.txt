@@ -1,0 +1,19 @@
+partdown 3
+part "Ansamblu înainte de lipire (2)" {
+  material "6061-T6"
+  color "#d7d2c4"
+  made by machine
+
+  param d = 130 mm in 126..134 mm "Diametru"
+  sketch disc_plan on xy(816.1 mm) { outline = circle(d: d) }
+  disc = extrude(disc_plan, 34 mm)
+  soft = chamfer(edges(disc.top), 1.5 mm)
+  sketch groove_plan on disc.top { outline = circle(d: 106 mm) - circle(d: 94 mm) }
+  groove = cut(groove_plan, depth: 5 mm)
+  sketch shaft_plan on disc.top { outline = circle(d: 34 mm) }
+  shaft = extrude(shaft_plan, 56 mm)
+  shaft_edge = chamfer(edges(shaft.top), 2 mm)
+  sketch pilot_plan on xy(826.1 mm) { outline = circle(d: 40 mm) }
+  pilot = cut(pilot_plan, depth: 12 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

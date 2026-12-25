@@ -1,0 +1,15 @@
+partdown 3
+part "Clemă și braț" {
+  material "6061-T6"
+  color "#6d7780"
+  made by machine
+
+  param size = 60 mm in 56..64 mm "Lățime"
+  sketch block_plan on xy(1053.50 mm) { outline = rect(size, 92 mm, center: [-130 mm, 208.21 mm], corner: 5 mm) - circle(d: 34.1 mm, center: [-130 mm, 228.21 mm]) }
+  block = extrude(block_plan, 60 mm)
+  sketch arm_plan on yz(-131 mm) { outline = circle(d: 28 mm, center: [192.21 mm, 1083.50 mm]) }
+  arm = extrude(arm_plan, 100.9 mm)
+  sketch knob_plan on yz(-188 mm) { outline = circle(d: 26 mm, center: [228.21 mm, 1083.50 mm]) }
+  knob = extrude(knob_plan, 29 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

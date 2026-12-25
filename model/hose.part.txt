@@ -1,0 +1,10 @@
+partdown 3
+part "Conductă de adeziv (10)" {
+  material "PU" (density: 1200 kg/m3)
+  color "#22272c"
+  bought
+
+  param d = 14 mm in 12..14 mm "Diametru"
+  run = tube(spline([[0, 175.306 mm, 1153.72 mm], [0, 197.916 mm, 1202.208 mm], [0, 219.047 mm, 1247.523 mm], [60 mm, 241.047 mm, 1292.523 mm], [180 mm, 236 mm, 1267.523 mm], [238 mm, 234 mm, 1230 mm], [240 mm, 234 mm, 1190 mm], [240 mm, 234 mm, 1154.5 mm]]), d: d, wall: 1.8 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

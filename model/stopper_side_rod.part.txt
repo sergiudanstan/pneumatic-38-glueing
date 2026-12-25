@@ -1,0 +1,12 @@
+partdown 3
+part "Tija opritorului lateral" {
+  material "304 stainless"
+  color "#dfe3e6"
+  bought
+
+  param d = 16 mm in 14..16 mm "Diametru"
+  sketch plan on xz(-200 mm) { outline = circle(d: d, center: [109 mm, 809 mm]) }
+  rod = extrude(plan, 110 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame back = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+}

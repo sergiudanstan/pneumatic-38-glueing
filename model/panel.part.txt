@@ -1,0 +1,15 @@
+partdown 3
+part "Panou adeziv" {
+  material "1018 steel"
+  color "#59697a"
+  made by laser then bend then coat
+
+  param width = 300 mm in 280..320 mm "Lățime"
+  sketch plan on xy(400 mm) { outline = rect(width, 6 mm, center: [330 mm, 266 mm]) }
+  sheet = extrude(plan, 830 mm)
+  sketch foot_plan on xy(400 mm) { outline = rect(width, 40 mm, center: [330 mm, 253 mm]) }
+  foot = extrude(foot_plan, 6 mm)
+  sketch shelf_plan on xy(905 mm) { outline = rect(140 mm, 150 mm, center: [395 mm, 189 mm], corner: 6 mm) }
+  shelf = extrude(shelf_plan, 6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

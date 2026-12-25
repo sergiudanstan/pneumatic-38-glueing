@@ -1,0 +1,17 @@
+partdown 3
+part "Pompă dozatoare (9)" {
+  material "6061-T6"
+  color "#d5d9d6"
+  bought
+
+  param tall = 190 mm in 170..200 mm "Înălțime"
+  sketch plan on xy(950 mm) { outline = rect(66 mm, 58 mm, center: [240 mm, 234 mm], corner: 5 mm) }
+  body = extrude(plan, tall)
+  sketch band on xy(1000 mm) { outline = rect(70 mm, 60 mm, center: [240 mm, 233 mm], corner: 5 mm) }
+  band_low = extrude(band, 12 mm)
+  sketch band_b on xy(1078 mm) { outline = rect(70 mm, 60 mm, center: [240 mm, 233 mm], corner: 5 mm) }
+  band_high = extrude(band_b, 12 mm)
+  sketch port on body.top { outline = circle(d: 18 mm, center: [240 mm, 234 mm]) }
+  outlet = extrude(port, 14 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

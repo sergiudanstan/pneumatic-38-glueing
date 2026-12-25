@@ -1,0 +1,14 @@
+partdown 3
+part "Tije și placă de ridicare" {
+  material "304 stainless"
+  color "#dfe3e6"
+  bought
+
+  param rod_d = 25 mm in 20..25 mm "Diametru"
+  sketch plate_plan on xy(586 mm) { outline = rect(116 mm, 116 mm, corner: 6 mm) }
+  plate = extrude(plate_plan, 14 mm)
+  sketch rod_plan on xy(420 mm) { outline = circle(d: rod_d) + circle(d: 12 mm, center: [42 mm, 42 mm]) + circle(d: 12 mm, center: [-42 mm, -42 mm]) }
+  rods = extrude(rod_plan, 167 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame up = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

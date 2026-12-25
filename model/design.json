@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-25T19:00:00Z"
+ },
+ "title": "Aplicator de adeziv",
+ "units": "engineering",
+ "couldInjure": true,
+ "risks": [
+  "injury"
+ ],
+ "suggest": [
+  {
+   "title": "Try it",
+   "about": "Ridică, rotește, aplică adeziv"
+  },
+  {
+   "title": "Build it",
+   "about": "Ce cumperi și cum montezi"
+  },
+  {
+   "title": "Estimate bead",
+   "about": "Estimate: turație și debit de adeziv"
+  }
+ ],
+ "safetyCheck": {"risks":["injury"],"outcome":"done","at":"2026-12-25T17:40:12.990Z"}
+}

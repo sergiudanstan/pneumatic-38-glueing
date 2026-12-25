@@ -1,0 +1,14 @@
+partdown 3
+part "Cilindru opritor lateral (4)" {
+  material "6061-T6"
+  color "#3d4650"
+  bought
+
+  param side = 56 mm in 50..60 mm "Latură"
+  sketch body_plan on xz(-226 mm) { outline = rect(side, side, center: [109 mm, 809 mm], corner: 4 mm) - circle(d: 16.5 mm, center: [109 mm, 809 mm]) }
+  body = extrude(body_plan, 92 mm)
+  sketch foot_plan on xz(-150 mm) { outline = rect(side, 60 mm, center: [109 mm, 752 mm]) }
+  foot = extrude(foot_plan, 34 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame back = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+}

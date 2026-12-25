@@ -1,0 +1,13 @@
+partdown 3
+part "Rezervor de adeziv (8)" {
+  material "304 stainless"
+  color "#c7ccd0"
+  bought
+
+  param d = 130 mm in 110..134 mm "Diametru"
+  sketch half on xz { profile = polygon([[0, 911 mm], [40 mm, 911 mm], [d / 2, 928 mm], [d / 2, 1130 mm], [44 mm, 1152 mm], [16 mm, 1158 mm], [16 mm, 1172 mm], [0, 1172 mm]]) }
+  tank = revolve(half, axis: y)
+  sketch pipe_plan on yz(-122 mm) { outline = circle(d: 14 mm, center: [45 mm, 965 mm]) }
+  pipe = extrude(pipe_plan, 90 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

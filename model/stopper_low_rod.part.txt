@@ -1,0 +1,12 @@
+partdown 3
+part "Tija opritorului vertical" {
+  material "304 stainless"
+  color "#dfe3e6"
+  bought
+
+  param d = 22 mm in 18..22 mm "Diametru"
+  sketch plan on xy(680 mm) { outline = circle(d: d, center: [-148.2 mm, 0]) }
+  rod = extrude(plan, 133 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame down = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+}

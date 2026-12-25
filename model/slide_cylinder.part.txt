@@ -1,0 +1,17 @@
+partdown 3
+part "Cilindru pneumatic (7)" {
+  material "6061-T6"
+  color "#d5d9d6"
+  bought
+
+  param tall = 106 mm in 100..110 mm "Înălțime"
+  sketch plan on xy(190 mm) { outline = rect(60 mm, 60 mm, center: [0, 45 mm], corner: 4 mm) - circle(d: 12.6 mm, center: [-15 mm, 45 mm]) - circle(d: 12.6 mm, center: [15 mm, 45 mm]) }
+  body = extrude(plan, tall)
+  sketch groove_plan on body.right { grooves = rect(5 mm, 120 mm, center: [35 mm, 243 mm]) + rect(5 mm, 120 mm, center: [55 mm, 243 mm]) }
+  grooves = cut(groove_plan, depth: 3 mm)
+  // Gland that guides the adhesive pipe
+  sketch gland_plan on xy(280 mm) { outline = rect(26 mm, 30 mm, center: [0, 3 mm], corner: 4 mm) - circle(d: 9 mm) }
+  gland = extrude(gland_plan, 16 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame down = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+}

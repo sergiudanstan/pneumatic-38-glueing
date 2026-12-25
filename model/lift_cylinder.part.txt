@@ -1,0 +1,15 @@
+partdown 3
+part "Cilindru de ridicare (6)" {
+  material "6061-T6"
+  color "#d5d9d6"
+  bought
+
+  param side = 116 mm in 110..120 mm "Latură"
+  sketch plan on xy(400 mm) { outline = rect(side, side, corner: 12 mm) - circle(d: 25.6 mm) - circle(d: 12.6 mm, center: [42 mm, 42 mm]) - circle(d: 12.6 mm, center: [-42 mm, -42 mm]) }
+  body = extrude(plan, 124 mm)
+  sketch groove_plan on body.front { grooves = rect(6 mm, 130 mm, center: [-24 mm, 462 mm]) + rect(6 mm, 130 mm, center: [24 mm, 462 mm]) }
+  grooves = cut(groove_plan, depth: 4 mm)
+  screws = hole(body.top, at: [[42 mm, -42 mm], [-42 mm, 42 mm]], d: 11 mm, depth: 7 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame up = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

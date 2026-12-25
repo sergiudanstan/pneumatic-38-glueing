@@ -1,0 +1,13 @@
+partdown 3
+part "Stativ (1)" {
+  material "304 stainless"
+  color "#dfe3e6"
+  made by saw then machine
+
+  param d = 34 mm in 30..36 mm "Diametrul coloanei"
+  sketch post_plan on xy(400 mm) { outline = circle(d: d, center: [-130 mm, 228.21 mm]) }
+  post = extrude(post_plan, 840 mm)
+  sketch foot_plan on xy(400 mm) { outline = circle(d: 92 mm, center: [-130 mm, 222.21 mm]) }
+  foot = extrude(foot_plan, 16 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

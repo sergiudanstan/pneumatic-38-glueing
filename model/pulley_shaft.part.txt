@@ -1,0 +1,15 @@
+partdown 3
+part "Ax cu roți" {
+  material "1018 steel"
+  color "#aeb6bc"
+  bought
+
+  param d = 53.6 mm in 53..54 mm "Diametrul roților"
+  sketch shaft_plan on xz(122 mm) { outline = circle(d: 14 mm, center: [-450 mm, 770 mm]) }
+  shaft = extrude(shaft_plan, 244 mm, down: true)
+  sketch wheel_a on xz(91 mm) { outline = circle(d: d, center: [-450 mm, 770 mm]) }
+  wheel_front = extrude(wheel_a, 32 mm, down: true)
+  sketch wheel_b on xz(-59 mm) { outline = circle(d: d, center: [-450 mm, 770 mm]) }
+  wheel_back = extrude(wheel_b, 32 mm, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

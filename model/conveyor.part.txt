@@ -1,0 +1,21 @@
+partdown 3
+part "Transportor cu două benzi (12)" {
+  material "6061-T6"
+  color "#c3c8cc"
+  made by saw then drill
+
+  param length = 960 mm in 900..1000 mm "Lungime"
+  sketch rails_plan on xz(116 mm) { outline = rect(length, 66 mm, center: [0, 765 mm], corner: 2 mm) - circle(d: 15 mm, center: [-450 mm, 770 mm]) - circle(d: 15 mm, center: [450 mm, 770 mm]) }
+  rail_front = extrude(rails_plan, 20 mm, down: true)
+  sketch rails_plan_b on xz(-96 mm) { outline = rect(length, 66 mm, center: [0, 765 mm], corner: 2 mm) - circle(d: 15 mm, center: [-450 mm, 770 mm]) - circle(d: 15 mm, center: [450 mm, 770 mm]) }
+  rail_back = extrude(rails_plan_b, 20 mm, down: true)
+  sketch groove on rail_front.front { outline = rect(length + 10 mm, 6 mm, center: [0, 752 mm]) }
+  groove_cut = cut(groove, depth: 4 mm)
+  sketch post_plan on xy(400 mm) { outline = repeat(rect(44 mm, 20 mm), at: [[-400 mm, -106 mm], [400 mm, -106 mm], [-400 mm, 106 mm], [400 mm, 106 mm]]) }
+  posts = extrude(post_plan, 334 mm)
+  sketch foot_plan on xy(400 mm) { outline = repeat(rect(80 mm, 56 mm, corner: 4 mm), at: [[-400 mm, -112 mm], [400 mm, -112 mm], [-400 mm, 112 mm], [400 mm, 112 mm]]) }
+  feet = extrude(foot_plan, 10 mm)
+  sketch tie_plan on xy(700 mm) { outline = rect(44 mm, 220 mm, center: [-400 mm, 0]) + rect(44 mm, 220 mm, center: [400 mm, 0]) }
+  ties = extrude(tie_plan, 24 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

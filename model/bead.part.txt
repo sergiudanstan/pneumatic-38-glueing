@@ -1,0 +1,11 @@
+partdown 3
+part "Cordon de adeziv" {
+  material "Epoxy" (density: 1200 kg/m3)
+  color "#e39a2d"
+  bought
+
+  param size = 6 mm in 5..7 mm "Grosime"
+  sketch half on xz { profile = circle(d: size, center: [50 mm, 848.4 mm]) }
+  bead = revolve(half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

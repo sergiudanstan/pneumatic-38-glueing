@@ -1,0 +1,15 @@
+partdown 3
+part "Bandă îngustă (12)" {
+  material "PU" (density: 1200 kg/m3)
+  color "#3b6b4c"
+  bought
+
+  param width = 28 mm in 20..30 mm "Lățime"
+  sketch loop on xz(75 mm + width / 2) {
+    outer = rect(900 mm, 60 mm, center: [0, 770 mm]) + circle(d: 60 mm, center: [-450 mm, 770 mm]) + circle(d: 60 mm, center: [450 mm, 770 mm])
+    inner = rect(900 mm, 54 mm, center: [0, 770 mm]) + circle(d: 54 mm, center: [-450 mm, 770 mm]) + circle(d: 54 mm, center: [450 mm, 770 mm])
+    outline = outer - inner
+  }
+  belt = extrude(loop, width, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

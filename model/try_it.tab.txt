@@ -1,0 +1,1732 @@
+{
+ "title": "Try it",
+ "about": "Ridică, rotește, aplică adeziv",
+ "show": "world",
+ "format": "4.158",
+ "physics": 8,
+ "result": "simulated",
+ "place": "factory",
+ "design": {
+  "fixed": true,
+  "loose": [
+   "workpiece[0]"
+  ],
+  "hollow": [
+   "work_carrier[0]",
+   "workpiece[0]"
+  ],
+  "standIns": {
+   "nozzle": []
+  }
+ },
+ "joints": {
+  "lift": {
+   "friction": "200 N",
+   "sound": "plain"
+  },
+  "rotate": {
+   "friction": "1 N·m",
+   "sound": "motor"
+  },
+  "advance": {
+   "friction": "30 N",
+   "sound": "plain"
+  },
+  "stop_low": {
+   "friction": "30 N",
+   "sound": "plain"
+  },
+  "stop_side": {
+   "friction": "30 N",
+   "sound": "plain"
+  }
+ },
+ "camera": {
+  "from": [
+   "30 deg",
+   "20 deg"
+  ],
+  "at": [
+   "40 mm",
+   "40 mm",
+   "860 mm"
+  ],
+  "span": "1100 mm"
+ },
+ "props": {
+  "glue_0": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "0.00 mm",
+       "50.00 mm",
+       "848.4 mm"
+      ],
+      [
+       "3.14 mm",
+       "49.90 mm",
+       "848.4 mm"
+      ],
+      [
+       "6.27 mm",
+       "49.61 mm",
+       "848.4 mm"
+      ],
+      [
+       "9.37 mm",
+       "49.11 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_1": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "8.68 mm",
+       "49.24 mm",
+       "848.4 mm"
+      ],
+      [
+       "11.76 mm",
+       "48.60 mm",
+       "848.4 mm"
+      ],
+      [
+       "14.79 mm",
+       "47.76 mm",
+       "848.4 mm"
+      ],
+      [
+       "17.76 mm",
+       "46.74 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_2": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "17.10 mm",
+       "46.98 mm",
+       "848.4 mm"
+      ],
+      [
+       "20.02 mm",
+       "45.82 mm",
+       "848.4 mm"
+      ],
+      [
+       "22.85 mm",
+       "44.47 mm",
+       "848.4 mm"
+      ],
+      [
+       "25.60 mm",
+       "42.95 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_3": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "25.00 mm",
+       "43.30 mm",
+       "848.4 mm"
+      ],
+      [
+       "27.67 mm",
+       "41.65 mm",
+       "848.4 mm"
+      ],
+      [
+       "30.23 mm",
+       "39.83 mm",
+       "848.4 mm"
+      ],
+      [
+       "32.67 mm",
+       "37.85 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_4": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "32.14 mm",
+       "38.30 mm",
+       "848.4 mm"
+      ],
+      [
+       "34.48 mm",
+       "36.21 mm",
+       "848.4 mm"
+      ],
+      [
+       "36.69 mm",
+       "33.97 mm",
+       "848.4 mm"
+      ],
+      [
+       "38.75 mm",
+       "31.60 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_5": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "38.30 mm",
+       "32.14 mm",
+       "848.4 mm"
+      ],
+      [
+       "40.24 mm",
+       "29.67 mm",
+       "848.4 mm"
+      ],
+      [
+       "42.03 mm",
+       "27.09 mm",
+       "848.4 mm"
+      ],
+      [
+       "43.65 mm",
+       "24.39 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_6": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "43.30 mm",
+       "25.00 mm",
+       "848.4 mm"
+      ],
+      [
+       "44.79 mm",
+       "22.23 mm",
+       "848.4 mm"
+      ],
+      [
+       "46.09 mm",
+       "19.38 mm",
+       "848.4 mm"
+      ],
+      [
+       "47.22 mm",
+       "16.44 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_7": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "46.98 mm",
+       "17.10 mm",
+       "848.4 mm"
+      ],
+      [
+       "47.97 mm",
+       "14.12 mm",
+       "848.4 mm"
+      ],
+      [
+       "48.76 mm",
+       "11.08 mm",
+       "848.4 mm"
+      ],
+      [
+       "49.36 mm",
+       "7.99 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_8": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "49.24 mm",
+       "8.68 mm",
+       "848.4 mm"
+      ],
+      [
+       "49.69 mm",
+       "5.57 mm",
+       "848.4 mm"
+      ],
+      [
+       "49.94 mm",
+       "2.44 mm",
+       "848.4 mm"
+      ],
+      [
+       "50.00 mm",
+       "-0.70 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_9": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "50.00 mm",
+       "0.00 mm",
+       "848.4 mm"
+      ],
+      [
+       "49.90 mm",
+       "-3.14 mm",
+       "848.4 mm"
+      ],
+      [
+       "49.61 mm",
+       "-6.27 mm",
+       "848.4 mm"
+      ],
+      [
+       "49.11 mm",
+       "-9.37 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_10": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "49.24 mm",
+       "-8.68 mm",
+       "848.4 mm"
+      ],
+      [
+       "48.60 mm",
+       "-11.76 mm",
+       "848.4 mm"
+      ],
+      [
+       "47.76 mm",
+       "-14.79 mm",
+       "848.4 mm"
+      ],
+      [
+       "46.74 mm",
+       "-17.76 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_11": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "46.98 mm",
+       "-17.10 mm",
+       "848.4 mm"
+      ],
+      [
+       "45.82 mm",
+       "-20.02 mm",
+       "848.4 mm"
+      ],
+      [
+       "44.47 mm",
+       "-22.85 mm",
+       "848.4 mm"
+      ],
+      [
+       "42.95 mm",
+       "-25.60 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_12": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "43.30 mm",
+       "-25.00 mm",
+       "848.4 mm"
+      ],
+      [
+       "41.65 mm",
+       "-27.67 mm",
+       "848.4 mm"
+      ],
+      [
+       "39.83 mm",
+       "-30.23 mm",
+       "848.4 mm"
+      ],
+      [
+       "37.85 mm",
+       "-32.67 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_13": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "38.30 mm",
+       "-32.14 mm",
+       "848.4 mm"
+      ],
+      [
+       "36.21 mm",
+       "-34.48 mm",
+       "848.4 mm"
+      ],
+      [
+       "33.97 mm",
+       "-36.69 mm",
+       "848.4 mm"
+      ],
+      [
+       "31.60 mm",
+       "-38.75 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_14": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "32.14 mm",
+       "-38.30 mm",
+       "848.4 mm"
+      ],
+      [
+       "29.67 mm",
+       "-40.24 mm",
+       "848.4 mm"
+      ],
+      [
+       "27.09 mm",
+       "-42.03 mm",
+       "848.4 mm"
+      ],
+      [
+       "24.39 mm",
+       "-43.65 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_15": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "25.00 mm",
+       "-43.30 mm",
+       "848.4 mm"
+      ],
+      [
+       "22.23 mm",
+       "-44.79 mm",
+       "848.4 mm"
+      ],
+      [
+       "19.38 mm",
+       "-46.09 mm",
+       "848.4 mm"
+      ],
+      [
+       "16.44 mm",
+       "-47.22 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_16": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "17.10 mm",
+       "-46.98 mm",
+       "848.4 mm"
+      ],
+      [
+       "14.12 mm",
+       "-47.97 mm",
+       "848.4 mm"
+      ],
+      [
+       "11.08 mm",
+       "-48.76 mm",
+       "848.4 mm"
+      ],
+      [
+       "7.99 mm",
+       "-49.36 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_17": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "8.68 mm",
+       "-49.24 mm",
+       "848.4 mm"
+      ],
+      [
+       "5.57 mm",
+       "-49.69 mm",
+       "848.4 mm"
+      ],
+      [
+       "2.44 mm",
+       "-49.94 mm",
+       "848.4 mm"
+      ],
+      [
+       "-0.70 mm",
+       "-50.00 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_18": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "0.00 mm",
+       "-50.00 mm",
+       "848.4 mm"
+      ],
+      [
+       "-3.14 mm",
+       "-49.90 mm",
+       "848.4 mm"
+      ],
+      [
+       "-6.27 mm",
+       "-49.61 mm",
+       "848.4 mm"
+      ],
+      [
+       "-9.37 mm",
+       "-49.11 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_19": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-8.68 mm",
+       "-49.24 mm",
+       "848.4 mm"
+      ],
+      [
+       "-11.76 mm",
+       "-48.60 mm",
+       "848.4 mm"
+      ],
+      [
+       "-14.79 mm",
+       "-47.76 mm",
+       "848.4 mm"
+      ],
+      [
+       "-17.76 mm",
+       "-46.74 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_20": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-17.10 mm",
+       "-46.98 mm",
+       "848.4 mm"
+      ],
+      [
+       "-20.02 mm",
+       "-45.82 mm",
+       "848.4 mm"
+      ],
+      [
+       "-22.85 mm",
+       "-44.47 mm",
+       "848.4 mm"
+      ],
+      [
+       "-25.60 mm",
+       "-42.95 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_21": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-25.00 mm",
+       "-43.30 mm",
+       "848.4 mm"
+      ],
+      [
+       "-27.67 mm",
+       "-41.65 mm",
+       "848.4 mm"
+      ],
+      [
+       "-30.23 mm",
+       "-39.83 mm",
+       "848.4 mm"
+      ],
+      [
+       "-32.67 mm",
+       "-37.85 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_22": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-32.14 mm",
+       "-38.30 mm",
+       "848.4 mm"
+      ],
+      [
+       "-34.48 mm",
+       "-36.21 mm",
+       "848.4 mm"
+      ],
+      [
+       "-36.69 mm",
+       "-33.97 mm",
+       "848.4 mm"
+      ],
+      [
+       "-38.75 mm",
+       "-31.60 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_23": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-38.30 mm",
+       "-32.14 mm",
+       "848.4 mm"
+      ],
+      [
+       "-40.24 mm",
+       "-29.67 mm",
+       "848.4 mm"
+      ],
+      [
+       "-42.03 mm",
+       "-27.09 mm",
+       "848.4 mm"
+      ],
+      [
+       "-43.65 mm",
+       "-24.39 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_24": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-43.30 mm",
+       "-25.00 mm",
+       "848.4 mm"
+      ],
+      [
+       "-44.79 mm",
+       "-22.23 mm",
+       "848.4 mm"
+      ],
+      [
+       "-46.09 mm",
+       "-19.38 mm",
+       "848.4 mm"
+      ],
+      [
+       "-47.22 mm",
+       "-16.44 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_25": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-46.98 mm",
+       "-17.10 mm",
+       "848.4 mm"
+      ],
+      [
+       "-47.97 mm",
+       "-14.12 mm",
+       "848.4 mm"
+      ],
+      [
+       "-48.76 mm",
+       "-11.08 mm",
+       "848.4 mm"
+      ],
+      [
+       "-49.36 mm",
+       "-7.99 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_26": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-49.24 mm",
+       "-8.68 mm",
+       "848.4 mm"
+      ],
+      [
+       "-49.69 mm",
+       "-5.57 mm",
+       "848.4 mm"
+      ],
+      [
+       "-49.94 mm",
+       "-2.44 mm",
+       "848.4 mm"
+      ],
+      [
+       "-50.00 mm",
+       "0.70 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_27": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-50.00 mm",
+       "-0.00 mm",
+       "848.4 mm"
+      ],
+      [
+       "-49.90 mm",
+       "3.14 mm",
+       "848.4 mm"
+      ],
+      [
+       "-49.61 mm",
+       "6.27 mm",
+       "848.4 mm"
+      ],
+      [
+       "-49.11 mm",
+       "9.37 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_28": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-49.24 mm",
+       "8.68 mm",
+       "848.4 mm"
+      ],
+      [
+       "-48.60 mm",
+       "11.76 mm",
+       "848.4 mm"
+      ],
+      [
+       "-47.76 mm",
+       "14.79 mm",
+       "848.4 mm"
+      ],
+      [
+       "-46.74 mm",
+       "17.76 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_29": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-46.98 mm",
+       "17.10 mm",
+       "848.4 mm"
+      ],
+      [
+       "-45.82 mm",
+       "20.02 mm",
+       "848.4 mm"
+      ],
+      [
+       "-44.47 mm",
+       "22.85 mm",
+       "848.4 mm"
+      ],
+      [
+       "-42.95 mm",
+       "25.60 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_30": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-43.30 mm",
+       "25.00 mm",
+       "848.4 mm"
+      ],
+      [
+       "-41.65 mm",
+       "27.67 mm",
+       "848.4 mm"
+      ],
+      [
+       "-39.83 mm",
+       "30.23 mm",
+       "848.4 mm"
+      ],
+      [
+       "-37.85 mm",
+       "32.67 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_31": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-38.30 mm",
+       "32.14 mm",
+       "848.4 mm"
+      ],
+      [
+       "-36.21 mm",
+       "34.48 mm",
+       "848.4 mm"
+      ],
+      [
+       "-33.97 mm",
+       "36.69 mm",
+       "848.4 mm"
+      ],
+      [
+       "-31.60 mm",
+       "38.75 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_32": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-32.14 mm",
+       "38.30 mm",
+       "848.4 mm"
+      ],
+      [
+       "-29.67 mm",
+       "40.24 mm",
+       "848.4 mm"
+      ],
+      [
+       "-27.09 mm",
+       "42.03 mm",
+       "848.4 mm"
+      ],
+      [
+       "-24.39 mm",
+       "43.65 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_33": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-25.00 mm",
+       "43.30 mm",
+       "848.4 mm"
+      ],
+      [
+       "-22.23 mm",
+       "44.79 mm",
+       "848.4 mm"
+      ],
+      [
+       "-19.38 mm",
+       "46.09 mm",
+       "848.4 mm"
+      ],
+      [
+       "-16.44 mm",
+       "47.22 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_34": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-17.10 mm",
+       "46.98 mm",
+       "848.4 mm"
+      ],
+      [
+       "-14.12 mm",
+       "47.97 mm",
+       "848.4 mm"
+      ],
+      [
+       "-11.08 mm",
+       "48.76 mm",
+       "848.4 mm"
+      ],
+      [
+       "-7.99 mm",
+       "49.36 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "glue_35": {
+   "on": "workpiece[0]",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-8.68 mm",
+       "49.24 mm",
+       "848.4 mm"
+      ],
+      [
+       "-5.57 mm",
+       "49.69 mm",
+       "848.4 mm"
+      ],
+      [
+       "-2.44 mm",
+       "49.94 mm",
+       "848.4 mm"
+      ],
+      [
+       "0.70 mm",
+       "50.00 mm",
+       "848.4 mm"
+      ]
+     ],
+     "d": "6 mm",
+     "color": "#e39a2d",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "title": "Aplică adezivul",
+   "duration": "10 s",
+   "expect": [],
+   "inputs": [],
+   "steps": [
+    {
+     "t": "0.2 s",
+     "for": "1.0 s",
+     "drive": "lift",
+     "to": "64 mm",
+     "most": "900 N",
+     "button": "Aplică adezivul",
+     "restarts": true
+    },
+    {
+     "t": "1.3 s",
+     "for": "0.6 s",
+     "drive": "advance",
+     "to": "0 mm",
+     "most": "900 N"
+    },
+    {
+     "t": "2.0 s",
+     "for": "5.0 s",
+     "drive": "rotate",
+     "to": "360 deg",
+     "most": "20 N·m"
+    },
+    {
+     "t": "2.38 s",
+     "for": "0.06 s",
+     "change": "glue_0",
+     "opacity": 1
+    },
+    {
+     "t": "2.64 s",
+     "for": "0.06 s",
+     "change": "glue_1",
+     "opacity": 1
+    },
+    {
+     "t": "2.82 s",
+     "for": "0.06 s",
+     "change": "glue_2",
+     "opacity": 1
+    },
+    {
+     "t": "2.98 s",
+     "for": "0.06 s",
+     "change": "glue_3",
+     "opacity": 1
+    },
+    {
+     "t": "3.12 s",
+     "for": "0.06 s",
+     "change": "glue_4",
+     "opacity": 1
+    },
+    {
+     "t": "3.25 s",
+     "for": "0.06 s",
+     "change": "glue_5",
+     "opacity": 1
+    },
+    {
+     "t": "3.37 s",
+     "for": "0.06 s",
+     "change": "glue_6",
+     "opacity": 1
+    },
+    {
+     "t": "3.48 s",
+     "for": "0.06 s",
+     "change": "glue_7",
+     "opacity": 1
+    },
+    {
+     "t": "3.59 s",
+     "for": "0.06 s",
+     "change": "glue_8",
+     "opacity": 1
+    },
+    {
+     "t": "3.69 s",
+     "for": "0.06 s",
+     "change": "glue_9",
+     "opacity": 1
+    },
+    {
+     "t": "3.8 s",
+     "for": "0.06 s",
+     "change": "glue_10",
+     "opacity": 1
+    },
+    {
+     "t": "3.9 s",
+     "for": "0.06 s",
+     "change": "glue_11",
+     "opacity": 1
+    },
+    {
+     "t": "3.99 s",
+     "for": "0.06 s",
+     "change": "glue_12",
+     "opacity": 1
+    },
+    {
+     "t": "4.09 s",
+     "for": "0.06 s",
+     "change": "glue_13",
+     "opacity": 1
+    },
+    {
+     "t": "4.18 s",
+     "for": "0.06 s",
+     "change": "glue_14",
+     "opacity": 1
+    },
+    {
+     "t": "4.28 s",
+     "for": "0.06 s",
+     "change": "glue_15",
+     "opacity": 1
+    },
+    {
+     "t": "4.37 s",
+     "for": "0.06 s",
+     "change": "glue_16",
+     "opacity": 1
+    },
+    {
+     "t": "4.46 s",
+     "for": "0.06 s",
+     "change": "glue_17",
+     "opacity": 1
+    },
+    {
+     "t": "4.56 s",
+     "for": "0.06 s",
+     "change": "glue_18",
+     "opacity": 1
+    },
+    {
+     "t": "4.65 s",
+     "for": "0.06 s",
+     "change": "glue_19",
+     "opacity": 1
+    },
+    {
+     "t": "4.74 s",
+     "for": "0.06 s",
+     "change": "glue_20",
+     "opacity": 1
+    },
+    {
+     "t": "4.84 s",
+     "for": "0.06 s",
+     "change": "glue_21",
+     "opacity": 1
+    },
+    {
+     "t": "4.93 s",
+     "for": "0.06 s",
+     "change": "glue_22",
+     "opacity": 1
+    },
+    {
+     "t": "5.03 s",
+     "for": "0.06 s",
+     "change": "glue_23",
+     "opacity": 1
+    },
+    {
+     "t": "5.12 s",
+     "for": "0.06 s",
+     "change": "glue_24",
+     "opacity": 1
+    },
+    {
+     "t": "5.22 s",
+     "for": "0.06 s",
+     "change": "glue_25",
+     "opacity": 1
+    },
+    {
+     "t": "5.33 s",
+     "for": "0.06 s",
+     "change": "glue_26",
+     "opacity": 1
+    },
+    {
+     "t": "5.43 s",
+     "for": "0.06 s",
+     "change": "glue_27",
+     "opacity": 1
+    },
+    {
+     "t": "5.54 s",
+     "for": "0.06 s",
+     "change": "glue_28",
+     "opacity": 1
+    },
+    {
+     "t": "5.66 s",
+     "for": "0.06 s",
+     "change": "glue_29",
+     "opacity": 1
+    },
+    {
+     "t": "5.78 s",
+     "for": "0.06 s",
+     "change": "glue_30",
+     "opacity": 1
+    },
+    {
+     "t": "5.91 s",
+     "for": "0.06 s",
+     "change": "glue_31",
+     "opacity": 1
+    },
+    {
+     "t": "6.05 s",
+     "for": "0.06 s",
+     "change": "glue_32",
+     "opacity": 1
+    },
+    {
+     "t": "6.21 s",
+     "for": "0.06 s",
+     "change": "glue_33",
+     "opacity": 1
+    },
+    {
+     "t": "6.41 s",
+     "for": "0.06 s",
+     "change": "glue_34",
+     "opacity": 1
+    },
+    {
+     "t": "6.69 s",
+     "for": "0.06 s",
+     "change": "glue_35",
+     "opacity": 1
+    },
+    {
+     "t": "7.1 s",
+     "for": "0.6 s",
+     "drive": "advance",
+     "to": "-60 mm",
+     "most": "900 N"
+    },
+    {
+     "t": "7.8 s",
+     "for": "1.0 s",
+     "drive": "lift",
+     "to": "0 mm",
+     "most": "900 N"
+    },
+    {
+     "t": "8.9 s",
+     "for": "1.0 s",
+     "drive": "rotate",
+     "to": "0 deg",
+     "most": "20 N·m"
+    }
+   ]
+  }
+ ]
+}

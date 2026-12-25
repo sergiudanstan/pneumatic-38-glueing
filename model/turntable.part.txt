@@ -1,0 +1,12 @@
+partdown 3
+part "Ax și platou de preluare" {
+  material "4140 steel"
+  color "#dfe3e6"
+  made by machine
+
+  param d = 76 mm in 70..78 mm "Diametrul platoului"
+  sketch half on xz { profile = polygon([[0, 662.2 mm], [30 mm, 662.2 mm], [30 mm, 672 mm], [20 mm, 676 mm], [20 mm, 772 mm], [d / 2, 776 mm], [d / 2, 790 mm], [19.5 mm, 790 mm], [18 mm, 798 mm], [0, 798 mm]]) }
+  shaft = revolve(half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame turn = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

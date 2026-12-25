@@ -1,0 +1,16 @@
+partdown 3
+part "Cilindru opritor vertical (4)" {
+  material "6061-T6"
+  color "#3d4650"
+  bought
+
+  param side = 56 mm in 50..60 mm "Latură"
+  sketch body_plan on xy(654 mm) { outline = rect(side, side, center: [-148.2 mm, 0], corner: 4 mm) - circle(d: 22.5 mm, center: [-148.2 mm, 0]) }
+  body = extrude(body_plan, 100 mm)
+  sketch cross_plan on xy(640 mm) { outline = rect(70 mm, 244 mm, center: [-148.2 mm, 0], corner: 3 mm) }
+  cross = extrude(cross_plan, 15 mm)
+  sketch ears_plan on xy(640 mm) { outline = rect(70 mm, 5.8 mm, center: [-148.2 mm, -119.1 mm]) + rect(70 mm, 5.8 mm, center: [-148.2 mm, 119.1 mm]) }
+  ears = extrude(ears_plan, 140 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame down = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+}

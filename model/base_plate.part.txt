@@ -1,0 +1,11 @@
+partdown 3
+part "Placă de bază" {
+  material "1018 steel"
+  color "#59697a"
+  made by machine then coat
+
+  param thick = 20 mm in 16..25 mm "Grosime"
+  sketch plan on xy(380 mm) { outline = rect(1000 mm, 470 mm, center: [0, 45 mm], corner: 14 mm) }
+  plate = extrude(plan, thick)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
